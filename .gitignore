@@ -1,0 +1,5 @@
+.env
+pdfservices-api-credentials.json
+package-lock.json
+/output_autotaggedPDF/
+/node_modules
